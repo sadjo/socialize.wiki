@@ -9,6 +9,11 @@
 - **Profile** (*Réglages*): display name, biography, profile picture and cover image (4:1 banner). Both images are
   cropped in the browser — drag and zoom — and can be repositioned later.
 - **Privacy**: *Réserver mes listes à mes abonnés* hides your followers and following lists from other visitors.
+  *Valider moi-même les demandes d'abonnement* makes every new follower, local or from the fediverse, wait for your
+  approval; requests show up in your notifications and are handled on the *Demandes* page of your profile (Accepter,
+  Refuser). Unticking the setting accepts the pending requests.
+- **Password** (*Réglages › Mot de passe*): changed by entering the current one (at least 10 characters); your other
+  devices are signed out, the current one stays signed in.
 - **Appearance** (*Réglages › Apparence*): light, dark, night violet or automatic theme, previewed instantly, and a
   **media filter** (off, light, medium, strong) that softens the colors of photos and videos in feeds and grids —
   post pages, the viewer and stories keep the original colors.
@@ -82,6 +87,8 @@ In captions and comments:
 | `@name@instance` | an account of the fediverse (Mastodon, Pixelfed…) |
 | `ig:@name` | an Instagram account |
 
+Web addresses (`https://…`, `www.example.org`, `example.org/page`) become links, here and in the fediverse.
+
 Suggestions appear as soon as you type `@`: accounts you follow, local accounts, then fediverse accounts. A second
 `@` switches to fediverse accounts only, and an unknown full address is looked up on its server. `Esc` closes the
 suggestions, `Ctrl+Space` opens them again. Mentioned accounts are notified.
@@ -98,7 +105,7 @@ accept. On your own profile you can remove a follower or unfollow an account.
 unread, or delete them. Administrators are also notified of new accounts.
 
 *Notifications › Sur cet appareil* enables **push notifications** on the current device: new posts and stories of
-the accounts you follow, likes and comments, each type can be switched on or off.
+the accounts you follow, likes and comments, follow requests to approve, each type can be switched on or off.
 
 ## Importing your Instagram archive
 
