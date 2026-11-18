@@ -1,110 +1,447 @@
 # Guide d'utilisation
 
-## Votre compte
+Utiliser Socialize : publier, partager avec ses proches, suivre des comptes d'ici et du fédivers.
 
-- **Connexion** avec l'adresse e-mail ou le nom d'utilisateur (`camille` ou `@camille`). Une personne qui n'a qu'un
-  compte Mastodon utilise *Se connecter avec Mastodon* si l'instance le permet (voir [Connexion Mastodon](Connexion-Mastodon)).
-- **Profil** (*Réglages*) : nom affiché, biographie, photo de profil et image de couverture (bandeau 4:1), recadrées
-  dans le navigateur (glisser, zoomer) et repositionnables plus tard.
-- **Confidentialité** : *Réserver mes listes à mes abonnés* cache vos listes d'abonnés et d'abonnements aux autres.
-  *Valider moi-même les demandes d'abonnement* : chaque nouvel abonné, d'ici ou du fédivers, attend votre accord ;
-  les demandes arrivent dans les notifications et se traitent sur la page *Demandes* du profil (Accepter, Refuser).
-  Décocher le réglage accepte les demandes en attente.
-- **Mot de passe** (*Réglages › Mot de passe*) : changé avec le mot de passe actuel (10 caractères au minimum) ; vos
-  autres appareils sont déconnectés, celui-ci reste connecté.
-- **Apparence** (*Réglages › Apparence*) : thème clair, sombre, violet nuit ou automatique, avec aperçu immédiat, et
-  **filtre des médias** (désactivé, léger, moyen, marqué) qui adoucit les couleurs des photos et vidéos dans les fils
-  et les grilles — la page d'une publication, la visionneuse et les stories gardent les couleurs d'origine.
-- **Application sur l'écran d'accueil** : sur iPhone/iPad, *Partager › Sur l'écran d'accueil* ; sur Android,
-  *Installer l'application*. Socialize s'ouvre alors en plein écran et peut envoyer des notifications.
+**Sommaire**
 
-Votre adresse dans le fédivers est `@nom@votre-instance` : donnez-la à vos proches sur Mastodon pour qu'ils vous suivent.
+- [Premiers pas](#premiers-pas)
+- [Compte et réglages](#compte-et-réglages)
+- [Publier](#publier)
+- [Stories](#stories)
+- [Groupes d'abonnés](#groupes-dabonnés)
+- [Fil et interactions](#fil-et-interactions)
+- [Mentions, hashtags et liens](#mentions-hashtags-et-liens)
+- [Suivre et être suivi](#suivre-et-être-suivi)
+- [Notifications](#notifications)
+- [Photothèques Immich et Synology](#photothèques-immich-et-synology)
+- [Instagram](#instagram)
+- [Importer son archive Instagram](#importer-son-archive-instagram)
+- [Avec un compte Mastodon](#avec-un-compte-mastodon)
+- [Administration](#administration) (administrateurs)
+
+## Premiers pas
+
+Socialize est un réseau photo et vidéo : on y publie des photos, des vidéos et des stories, on suit des comptes
+et on échange avec eux par des « J'aime » et des commentaires. Il fait partie du **fédivers** : on peut suivre des
+comptes Mastodon ou Pixelfed, et être suivi par eux, sans qu'ils aient besoin d'un compte ici.
+
+### Rejoindre l'instance
+
+Selon le choix de son administrateur, on rejoint une instance par une **invitation** (un lien reçu par e-mail ou
+transmis autrement), par **inscription libre** (*Créer un compte*), ou avec un **compte Mastodon** existant
+(*Se connecter avec Mastodon*, voir [Avec un compte Mastodon](#avec-un-compte-mastodon)).
+
+Un nouveau compte peut tout de suite suivre, aimer et commenter. **Publier** demande le droit *Publication*, accordé
+par un administrateur.
+
+### Se connecter
+
+La connexion se fait avec l'adresse e-mail ou le nom d'utilisateur (`camille` ou `@camille`) et le mot de passe.
+*Rester connecté* garde la session ouverte 30 jours sur cet appareil.
+
+### Votre adresse dans le fédivers
+
+Votre adresse est `@nom@votre-instance`. Donnez-la à vos proches sur Mastodon ou Pixelfed : ils la saisissent dans
+leur recherche pour vous suivre.
+
+### Installer l'application
+
+Socialize s'installe comme une application, sans passer par un magasin d'applications :
+
+- sur iPhone ou iPad, dans Safari : *Partager › Sur l'écran d'accueil* ;
+- sur Android, dans Chrome : *Installer l'application* (ou *Ajouter à l'écran d'accueil*) ;
+- sur ordinateur, Chrome et Edge proposent aussi de l'installer depuis la barre d'adresse.
+
+Elle s'ouvre alors en plein écran et peut envoyer des [notifications](#sur-cet-appareil).
+
+### Se repérer
+
+Le **menu** (à gauche sur ordinateur, en bas et dans *Menu* sur téléphone) mène aux fils, à la recherche, au bouton
+*Créer*, aux notifications, à votre profil et aux réglages. Les petits **?** à côté des titres ouvrent la partie de
+cette aide qui correspond à la page.
+
+## Compte et réglages
+
+Tout se règle dans *Réglages*, onglet par onglet.
+
+### Profil
+
+*Réglages › Profil* : nom affiché, biographie, photo de profil et image de couverture (bandeau 4:1). Les deux images
+se recadrent dans le navigateur (glisser, zoomer) et se repositionnent plus tard sans les renvoyer. La biographie
+accepte les mentions et les liens.
+
+### Confidentialité
+
+Deux cases, dans *Réglages › Profil* :
+
+- **Réserver mes listes à mes abonnés** : les autres visiteurs voient seulement le nombre d'abonnés et d'abonnements,
+  pas les listes.
+- **Valider moi-même les demandes d'abonnement** : chaque nouvel abonné, d'ici ou du fédivers, attend votre accord
+  avant de voir vos publications réservées aux abonnés (voir [Demandes d'abonnement](#demandes-dabonnement)).
+  Décocher la case accepte les demandes en attente.
+
+### Mot de passe
+
+*Réglages › Mot de passe* : saisissez votre mot de passe actuel, puis le nouveau deux fois (10 caractères au minimum ;
+un mot de passe connu pour avoir fuité est refusé). Vos autres appareils et navigateurs sont déconnectés, celui-ci
+reste connecté.
+
+Mot de passe oublié : demandez à un administrateur de vous en choisir un nouveau.
+
+### Apparence
+
+*Réglages › Apparence*, propre à chaque personne et valable sur tous ses appareils :
+
+- **Thème** : clair, sombre, violet nuit ou automatique (suit le réglage de l'appareil), avec aperçu immédiat ;
+- **Filtre des médias** : désactivé, léger, moyen ou marqué. Il adoucit les couleurs des photos et vidéos dans les
+  fils et les grilles ; la page d'une publication, la visionneuse et les stories gardent les couleurs d'origine. Vos
+  fichiers ne sont jamais modifiés.
+
+### Autres onglets
+
+- *Groupes* : vos [groupes d'abonnés](#groupes-dabonnés) ;
+- *Immich* et *Synology* : vos [photothèques](#photothèques-immich-et-synology) ;
+- *Instagram* : la [publication sur Instagram](#publier-aussi-sur-instagram).
 
 ## Publier
 
-Le bouton **Créer** propose *Publication* ou *Story*. Seuls les comptes qui ont le droit **Publication** peuvent
-publier (toujours acquis aux administrateurs).
+Le bouton **Créer** propose *Publication* ou *Story* (voir [Stories](#stories)). Il faut le droit *Publication*,
+accordé par un administrateur.
 
-### Publications
+### Créer une publication
 
-- Jusqu'à **20 photos et vidéos**, depuis l'appareil ou une photothèque connectée ([Immich, Synology Photos](Integrations-fr)).
-  Les sélections s'ajoutent ; ordre par glisser-déposer ou ◀ ▶ ; loupe pour un aperçu en grand ; retrait d'un média
-  depuis l'aperçu.
-- **Texte alternatif** pour chaque média : décrivez vos images pour les personnes qui utilisent un lecteur d'écran.
-- **Légende** avec `#hashtags` et mentions (voir plus bas), **lieu** et **avertissement de contenu** facultatif qui
-  floute les médias jusqu'à ce qu'on choisisse de les voir.
-- **Musique** (*Ajouter une musique*) : recherche de morceaux Creative Commons dans Openverse, pré-écoute, choix du
-  début de la boucle de 30 s. Les crédits s'affichent automatiquement ; vos favoris sont proposés en premier.
-- **Visibilité** :
+- Jusqu'à **20 photos et vidéos**, depuis l'appareil ou une photothèque connectée ([Immich ou Synology
+  Photos](#photothèques-immich-et-synology)). Les sélections s'ajoutent ; l'ordre se change par glisser-déposer ou avec ◀ ▶ ; la loupe
+  ouvre un aperçu en grand ; un média se retire depuis l'aperçu.
+- **Texte alternatif** pour chaque média : décrivez l'image pour les personnes qui utilisent un lecteur d'écran.
+- **Légende**, avec `#hashtags`, mentions et liens (voir [Mentions, hashtags et liens](#mentions-hashtags-et-liens)).
+- **Lieu** facultatif.
+- **Avertissement de contenu** facultatif : les médias restent floutés jusqu'à ce qu'on choisisse de les voir.
+
+Les originaux et leurs métadonnées sont conservés ; les copies publiques ne contiennent pas votre position GPS.
+
+### Ajouter une musique
+
+*Ajouter une musique* cherche des morceaux sous licence Creative Commons dans Openverse : pré-écoute, choix du début
+de la boucle de 30 secondes. Le morceau se joue quand la publication est à l'écran ; ses crédits (titre, artiste,
+licence) s'affichent sous l'auteur. Vos favoris sont proposés en premier.
+
+### Visibilité
 
 | Visibilité | Qui la voit | Envoyée dans le fédivers |
 | --- | --- | --- |
 | *Public* | Tout le monde, dans les fils publics | Oui |
 | *Non répertorié* | Toute personne qui a le lien, absente des fils | Non |
 | *Abonnés* | Vos abonnés acceptés | Oui |
-| *Groupes* | Les abonnés membres des groupes choisis | Non |
+| *Groupes* | Les abonnés membres des groupes choisis (voir [Groupes d'abonnés](#groupes-dabonnés)) | Non |
 | *Privé* | Vous seul | Non |
 
-Les photos sont converties en WebP et les vidéos en MP4 en tâche de fond ; une publication avec vidéo reste *en
-attente* pendant la conversion, avec sa progression sur votre profil.
+### Après l'envoi
 
-Une fois publiée, une publication se **modifie** (légende, lieu, visibilité, avertissement, médias), s'**archive**
-(elle quitte le profil et les fils mais reste visible pour vous dans *Archives*) ou se **supprime**.
+Les photos sont converties en WebP et les vidéos en MP4 en tâche de fond. Une publication avec vidéo reste *en
+préparation* pendant la conversion, avec sa progression sur votre profil ; elle paraît ensuite d'elle-même.
 
-### Stories
+### Modifier, archiver ou supprimer
 
-- Une photo ou une vidéo par story, jusqu'à 10 à la fois, avec texte superposé et musique facultatifs.
-- Visibles **24 heures** par tout le monde, par vos abonnés ou par des groupes.
-- Une story expirée rejoint vos archives ; depuis *Mes stories*, mettez-la **à la une** sur votre profil.
-- Vous voyez qui a vu vos stories.
+Depuis le menu **⋯** d'une publication :
+
+- **Modifier** : légende, lieu, visibilité, avertissement et médias ;
+- **Archiver** : la publication quitte le profil et les fils mais reste visible pour vous dans *Archives* ; elle
+  revient en la désarchivant ;
+- **Supprimer** : définitivement, ici et dans le fédivers.
+
+## Stories
+
+Une story est une photo ou une vidéo visible **24 heures**.
+
+### Publier une story
+
+*Créer › Story* : jusqu'à 10 photos ou vidéos à la fois, chacune devenant une story. Un texte superposé et une musique
+sont facultatifs. La visibilité se choisit comme pour une publication : tout le monde, vos abonnés ou des
+[groupes](#groupes-dabonnés).
+
+### Regarder les stories
+
+La barre des stories, en haut du fil, montre d'abord les vôtres, puis les stories non vues des comptes suivis. Un
+appui à droite passe à la suivante, à gauche revient en arrière ; un appui long met en pause.
+
+Vous voyez qui a vu vos stories.
+
+### Mettre une story à la une
+
+Une story expirée rejoint vos archives de stories. Depuis *Mes stories*, mettez-la **à la une** : elle reste alors sur
+votre profil, sous la photo de profil, regroupée avec d'autres sous un titre de votre choix.
 
 ## Groupes d'abonnés
 
-*Réglages › Groupes* : créez des groupes (famille, amis proches…) et choisissez leurs membres parmi vos abonnés. À la
-publication, choisissez la visibilité *Groupes* et un ou plusieurs groupes. Les membres voient un badge *Groupe* ;
-vous voyez les noms des groupes. Supprimer un groupe rend privées les publications qui ne visaient que lui.
+Les groupes réservent des publications et des stories à une partie de vos abonnés : famille, amis proches…
 
-## Fil, « J'aime » et commentaires
+### Créer un groupe
 
-- **Accueil** (*Publications*) : vos publications et celles des comptes suivis. La barre des stories montre d'abord
-  les vôtres, puis les stories non vues des comptes suivis.
-- **J'aime** avec le cœur ou un double tap ; le compteur montre qui a aimé.
-- **Commentaires** directement dans le fil ; l'auteur du commentaire ou de la publication peut le supprimer.
-- **Menu ⋯** : ouvrir, partager (e-mail, lien, Facebook, Instagram, partage du système), voir sur l'instance
-  d'origine, modifier, archiver, supprimer.
-- Les vidéos se lisent sans le son quand elles sont visibles ; le bouton son vaut pour toutes. Un clic sur une photo
-  ou une vidéo ouvre la visionneuse plein écran (flèches, clavier, balayage).
+*Réglages › Groupes* : créez un groupe, nommez-le et choisissez ses membres parmi vos abonnés. Un même abonné peut être
+dans plusieurs groupes, et les comptes Mastodon connectés ici peuvent en faire partie.
 
-## Mentions
+### Publier pour un groupe
 
-Dans les légendes et les commentaires :
+À la publication, choisissez la visibilité *Groupes* et un ou plusieurs groupes. Les membres voient un badge *Groupe*
+sur la publication ; vous seul voyez les noms des groupes.
 
-| Syntaxe | Mentionne |
+Les publications réservées à des groupes restent sur l'instance : elles ne partent jamais dans le fédivers.
+
+Supprimer un groupe rend privées les publications qui ne visaient que lui.
+
+## Fil et interactions
+
+### Les fils
+
+- **Publications** (accueil) : vos publications et celles des comptes que vous suivez, des plus récentes aux plus
+  anciennes ;
+- **Local** : les publications publiques des comptes de cette instance ;
+- **Fédéré** : les publications publiques reçues du fédivers, venues des comptes que suivent les personnes d'ici.
+
+### J'aime et commentaires
+
+- **J'aime** avec le cœur ou un double appui sur le média ; le compteur montre qui a aimé.
+- **Commentaires** directement dans le fil ou sur la page de la publication. L'auteur d'un commentaire, comme celui de
+  la publication, peut le supprimer.
+
+### Le menu d'une publication
+
+Le menu **⋯** permet d'ouvrir la publication, de la partager (lien, e-mail, Facebook, Instagram, partage du système),
+de la voir sur son instance d'origine, et pour vos publications de la modifier, l'archiver ou la supprimer.
+
+### Photos et vidéos
+
+Les vidéos se lisent sans le son quand elles sont à l'écran ; le bouton du son vaut pour toutes. Un clic sur une photo
+ou une vidéo ouvre la visionneuse plein écran : flèches, clavier ou balayage pour passer d'un média à l'autre.
+
+## Mentions, hashtags et liens
+
+Dans les légendes, les commentaires et la biographie :
+
+| Saisie | Devient |
 | --- | --- |
-| `@nom` | un compte de cette instance |
-| `@nom@instance` | un compte du fédivers (Mastodon, Pixelfed…) |
-| `ig:@nom` | un compte Instagram |
+| `@nom` | une mention d'un compte de cette instance |
+| `@nom@instance` | une mention d'un compte du fédivers (Mastodon, Pixelfed…) |
+| `ig:@nom` | un lien vers un compte Instagram |
+| `#mot` | un hashtag |
+| `https://…`, `www.exemple.fr`, `exemple.fr/page` | un lien |
 
-Les adresses web (`https://…`, `www.exemple.fr`, `exemple.fr/page`) deviennent des liens, ici et dans le fédivers.
+### Mentionner un compte
 
-Les suggestions apparaissent dès « @ » : comptes suivis, comptes d'ici, puis du fédivers. Un second « @ » bascule
-vers les comptes du fédivers seulement, et une adresse complète encore inconnue est cherchée sur son serveur. Échap
-ferme les suggestions, Ctrl+Espace les rouvre. Les comptes mentionnés sont prévenus.
+Les suggestions apparaissent dès « @ » : comptes suivis, comptes d'ici, puis du fédivers. Un second « @ » bascule vers
+les comptes du fédivers seulement, et une adresse complète encore inconnue est cherchée sur son serveur. Échap ferme
+les suggestions, Ctrl+Espace les rouvre. Les comptes mentionnés sont prévenus, ici comme dans le fédivers.
 
-## Suivre
+### Les liens
 
-La *Recherche* trouve les comptes par nom ou par adresse du fédivers (`@nom@instance`). Suivre un compte distant
-importe ses publications photo et vidéo récentes. Un compte qui valide ses abonnés affiche *Demande envoyée*
-jusqu'à son accord. Sur votre profil, vous pouvez retirer un abonné ou ne plus suivre un compte.
+Les adresses web deviennent des liens, sur la page comme dans le fédivers, avec ou sans `https://`. Elles s'affichent
+raccourcies : `https://www.exemple.fr/une/page/longue` devient `exemple.fr/une/page/lon…`. La ponctuation qui suit une
+adresse n'en fait pas partie.
+
+Un `#` ou un `@` à l'intérieur d'une adresse n'est ni un hashtag ni une mention.
+
+## Suivre et être suivi
+
+### Trouver des comptes
+
+*Rechercher* trouve les comptes par nom, ou par adresse du fédivers (`@nom@instance`). Suivre un compte distant
+importe ses publications photo et vidéo récentes.
+
+### Suivre un compte
+
+*Suivre* sur son profil. Si le compte valide ses abonnés, le bouton affiche *Demande envoyée* jusqu'à son accord ; la
+demande s'annule d'un clic. Ses publications réservées aux abonnés ne vous sont visibles qu'une fois la demande
+acceptée.
+
+### Demandes d'abonnement
+
+Avec le réglage *Valider moi-même les demandes d'abonnement* (voir [Confidentialité](#confidentialité)),
+chaque demande vous est notifiée. La page *Demandes*, ouverte depuis le compteur de votre profil ou la notification,
+liste les comptes en attente avec **Accepter** et **Refuser**. Un compte refusé n'est pas prévenu explicitement ; il
+peut redemander plus tard.
+
+### Gérer vos abonnés et abonnements
+
+Sur votre profil, les compteurs *abonnés* et *abonnements* ouvrent les listes : **Retirer** un abonné (il n'est pas
+prévenu) ou **Ne plus suivre** un compte.
 
 ## Notifications
 
-*Notifications* liste les « J'aime », commentaires et mentions reçus d'ici et du fédivers, à marquer lus ou non lus,
-ou à supprimer. Les administrateurs sont aussi prévenus des nouveaux comptes.
+### Dans l'application
 
-*Notifications › Sur cet appareil* active les **notifications** sur l'appareil : nouvelles publications et stories
-des comptes suivis, « J'aime » et commentaires, demandes d'abonnement à valider, chaque type pouvant être coupé.
+*Notifications* liste ce qui vous concerne, d'ici et du fédivers : « J'aime », commentaires, mentions et demandes
+d'abonnement. Une notification ouvre la publication ou la page concernée et se marque lue ; elle peut aussi être
+marquée non lue ou supprimée, une à une ou toutes ensemble.
+
+Les administrateurs sont aussi prévenus des nouveaux comptes.
+
+### Sur cet appareil
+
+*Notifications › Sur cet appareil* active les notifications du téléphone ou de l'ordinateur (sur iPhone et iPad, après
+avoir [installé l'application](#installer-lapplication)). Chaque type peut être coupé :
+
+- nouvelles publications et nouvelles stories des comptes suivis ;
+- « J'aime » et commentaires sur vos publications ;
+- demandes d'abonnement à valider.
+
+Le réglage vaut pour chaque appareil activé ; *Désactiver* l'arrête sur celui-ci.
+
+## Photothèques Immich et Synology
+
+Une photothèque connectée permet de choisir les médias d'une publication directement dans vos albums. Les originaux
+sont copiés avec leurs métadonnées (date, lieu, appareil) au moment de publier.
+
+### Immich
+
+*Réglages › Immich* : adresse du serveur Immich et clé API, créée dans Immich (*Paramètres du compte › Clés API*) avec
+les droits `user.read`, `asset.read`, `asset.view`, `asset.download`, `asset.statistics`, `album.read`,
+`album.create` et `albumAsset.create`. La clé est chiffrée et jamais réaffichée.
+
+À la création d'une publication, l'onglet **Immich** montre la photothèque par jour et par lieu, avec un filtre par
+album et *Aller au* pour sauter à une date. Un clic sélectionne une vignette, la loupe ouvre l'aperçu en grand. Les
+médias publiés peuvent rejoindre un album Immich *Publié sur Socialize*. Les photos live sont prises en charge.
+
+### Synology Photos
+
+*Réglages › Synology* : adresse du serveur Synology (DSM 7), identifiant et mot de passe DSM, et code à usage unique si
+la double authentification est active. Seule la session ouverte est gardée, chiffrée, jamais le mot de passe.
+
+L'onglet **Synology Photos** propose l'espace personnel, l'espace partagé et les albums, avec les mêmes aperçus et
+sélections qu'Immich. Quand la session expire, Socialize propose de se reconnecter.
+
+### Mélanger les sources
+
+Médias de l'appareil, d'Immich et de Synology Photos se mêlent dans une même publication ; la légende et le lieu sont
+préremplis depuis la photothèque quand ils y figurent.
+
+## Instagram
+
+### Publier aussi sur Instagram
+
+*Réglages › Instagram* connecte un compte Instagram **professionnel** (Créateur ou Entreprise, exigé par Instagram).
+Des règles choisissent les visibilités pour lesquelles *Publier aussi sur Instagram* est coché d'avance, et si elles
+valent pour les stories ; la case reste modifiable à chaque publication.
+
+L'envoi se fait en tâche de fond quand les médias sont prêts. Son état s'affiche sur la publication, avec *Réessayer*
+en cas d'échec ; une publication déjà en ligne peut aussi partir après coup. La connexion demande une application
+Meta, que l'administrateur de l'instance peut fournir.
+
+### Partager vers Instagram
+
+Sans compte professionnel, **Partager vers Instagram** (menu **⋯** d'une publication, ou *Mes stories*) ouvre le
+partage du téléphone avec les photos et les vidéos, et copie la légende : il reste à la coller dans Instagram. Sur
+ordinateur, les fichiers se téléchargent.
+
+### Mentionner un compte Instagram
+
+`ig:@nom` dans une légende devient un lien vers ce compte Instagram, et une vraie mention dans la copie envoyée sur
+Instagram (voir [Mentions, hashtags et liens](#mentions-hashtags-et-liens)).
 
 ## Importer son archive Instagram
 
-Avec le droit **Import Instagram**, voir [Intégrations › Import Instagram](Integrations-fr#import-instagram).
+Avec le droit *Import Instagram*, accordé par un administrateur, vous rapatriez tout votre historique Instagram
+(*Import Instagram* dans le menu) : publications, carrousels, vidéos, publications archivées et stories, avec leurs
+dates d'origine.
+
+### Demander l'archive à Instagram
+
+Dans Instagram : *Espace Comptes › Vos informations et autorisations › Télécharger vos informations*. Choisissez le
+format **JSON**, depuis le début, et au moins le *Contenu* (publications, stories). Instagram envoie un ou plusieurs
+fichiers `.zip`.
+
+### Envoyer l'archive
+
+Envoyez les fichiers `.zip` (jusqu'à 20 Go en tout). L'envoi part par morceaux et **reprend** après une coupure. Les
+messages privés ne sont jamais lus.
+
+### Choisir ce qui est importé
+
+Une fois l'archive analysée, choisissez la visibilité de l'import, puis, publication par publication, une autre
+visibilité, *Archiver* ou *Ne pas importer*. Un groupe d'abonnés par défaut est facultatif.
+
+### Après l'import
+
+Les publications gardent leur date, les carrousels leur ordre ; les publications archivées sur Instagram rejoignent
+vos archives et les stories vos archives de stories. Relancer un import ne crée aucun doublon.
+
+Les publications publiques importées ne sont pas annoncées à vos abonnés du fédivers, pour ne pas les inonder. Dans les
+légendes importées, `@nom` mène au profil Instagram de ce compte.
+
+## Avec un compte Mastodon
+
+Si l'instance le permet, une personne qui a déjà un compte Mastodon utilise Socialize **sans créer de compte
+ici** : *Se connecter avec Mastodon*, puis elle choisit son serveur et autorise l'accès.
+
+### Ce qui change avec un compte Mastodon
+
+- **Profil** : ce sont vos publications Mastodon ; le profil se modifie sur votre serveur Mastodon.
+- **Fil** : les publications des comptes que vous suivez et que l'instance connaît, comptes d'ici compris.
+- **Stories** : celles des comptes d'ici que vous suivez.
+- **« J'aime », commentaires et abonnements** passent par votre serveur Mastodon.
+- **Publier** : les photos et vidéos publiées depuis Socialize partent sur votre compte Mastodon.
+- **Import Instagram** : possible si un administrateur l'autorise ; l'archive est publiée sur votre compte Mastodon.
+
+Socialize agit avec l'autorisation accordée à la connexion, sans jamais connaître votre mot de passe Mastodon.
+
+### Créer un compte Mastodon
+
+Si l'administrateur l'a prévu, l'écran de connexion propose aussi de créer un compte sur un serveur Mastodon choisi.
+
+## Administration
+
+Le premier compte créé sur une instance est administrateur. Les administrateurs trouvent **Administration** dans le
+menu.
+
+### Comptes
+
+*Administration › Comptes* liste les comptes de l'instance, administrateurs signalés, et les comptes Mastodon
+connectés.
+
+- **Créer un compte** : e-mail, nom d'utilisateur, nom affiché, mot de passe (sans longueur minimale ici) et droits.
+- **Droits**, accordés ou retirés compte par compte :
+
+| Droit | Permet |
+| --- | --- |
+| *Publication* | Publier, créer des stories, publier depuis Immich et Synology Photos |
+| *Import Instagram* | Importer une archive Instagram (avec *Publication*) |
+
+Un nouveau compte n'a aucun droit tant qu'un administrateur ne l'accorde pas ; un administrateur a les deux. Vous êtes
+prévenu de chaque nouveau compte dans les notifications.
+
+- **Mot de passe** : en choisir un nouveau pour un compte qui l'a oublié, puis le lui transmettre ; ses appareils sont
+  déconnectés.
+- **Photo et couverture** d'un compte, à remplacer si besoin.
+- **Supprimer** un compte, ou retirer l'accès d'un compte Mastodon connecté.
+- **Date d'une publication** : modifiable depuis la publication elle-même.
+
+### Invitations
+
+*Administration › Invitations* crée un lien d'inscription à usage unique, valable 7 jours, envoyé par e-mail ou copié
+pour le transmettre autrement. Il fonctionne même quand les inscriptions sont fermées ; une invitation en attente peut
+être révoquée.
+
+### Bloc Instance
+
+*Administration › Instance* modifie le bloc affiché à côté des fils : un titre et un texte en Markdown, avec une barre
+d'édition (gras, liens, listes, images). Il convient à un mot d'accueil, aux règles de l'instance ou à un contact.
+
+### Réglages du serveur
+
+Ces choix se font dans la configuration de l'instance (fichier d'environnement), puis au redémarrage :
+
+- `REGISTRATION` : `invite` (sur invitation, par défaut), `open` ou `closed` ;
+- `HOME_LOGIN_ONLY=1` : tout cacher aux visiteurs non connectés ;
+- `MASTODON_LOGIN` : connexion avec Mastodon, ouverte à tout serveur ou limitée à une liste.
+
+### En console
+
+Tout se fait aussi en ligne de commande, par exemple :
+
+```bash
+docker compose exec app php bin/console app:user:create alice@example.org alice --admin --name="Alice"
+printf '%s' 'nouveau-mot-de-passe' | docker compose exec -T app php bin/console app:user:password alice --password-stdin
+docker compose exec app php bin/console app:federation:refresh alice --essai
+```
+
+La liste complète figure dans la documentation de l'instance (*Commandes console*).

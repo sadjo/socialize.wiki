@@ -1,112 +1,438 @@
 # User Guide
 
-> The interface of Socialize is currently in French. This guide gives the French labels in *italics*.
+How to use Socialize: posting, sharing with your people, following accounts here and in the fediverse.
 
-## Your account
+**Contents**
 
-- **Sign in** with your e-mail address or your username (`camille` or `@camille`). Accounts that only exist on
-  Mastodon can use *Se connecter avec Mastodon* when the instance allows it (see [Mastodon Sign-In](Mastodon-Sign-In)).
-- **Profile** (*Réglages*): display name, biography, profile picture and cover image (4:1 banner). Both images are
-  cropped in the browser — drag and zoom — and can be repositioned later.
-- **Privacy**: *Réserver mes listes à mes abonnés* hides your followers and following lists from other visitors.
-  *Valider moi-même les demandes d'abonnement* makes every new follower, local or from the fediverse, wait for your
-  approval; requests show up in your notifications and are handled on the *Demandes* page of your profile (Accepter,
-  Refuser). Unticking the setting accepts the pending requests.
-- **Password** (*Réglages › Mot de passe*): changed by entering the current one (at least 10 characters); your other
-  devices are signed out, the current one stays signed in.
-- **Appearance** (*Réglages › Apparence*): light, dark, night violet or automatic theme, previewed instantly, and a
-  **media filter** (off, light, medium, strong) that softens the colors of photos and videos in feeds and grids —
-  post pages, the viewer and stories keep the original colors.
-- **Home screen app**: on iPhone/iPad use *Share › Add to Home Screen*; on Android, *Install app*. Socialize then
-  opens full screen and can send push notifications.
+- [Getting started](#getting-started)
+- [Account and settings](#account-and-settings)
+- [Posting](#posting)
+- [Stories](#stories)
+- [Audience groups](#audience-groups)
+- [Feed and interactions](#feed-and-interactions)
+- [Mentions, hashtags and links](#mentions-hashtags-and-links)
+- [Following and followers](#following-and-followers)
+- [Notifications](#notifications)
+- [Immich and Synology photo libraries](#immich-and-synology-photo-libraries)
+- [Instagram](#instagram)
+- [Importing your Instagram archive](#importing-your-instagram-archive)
+- [With a Mastodon account](#with-a-mastodon-account)
+- [Administration](#administration) (administrators)
 
-Your address in the fediverse is `@username@your-instance`: share it with people on Mastodon so they can follow you.
+## Getting started
+
+Socialize is a photo and video network: you post photos, videos and stories, follow accounts and interact with
+them through likes and comments. It is part of the **fediverse**: you can follow Mastodon or Pixelfed accounts, and be
+followed by them, without them needing an account here.
+
+### Joining the instance
+
+Depending on its administrator's choice, you join an instance with an **invitation** (a link received by email or
+passed on otherwise), by **open sign-up** (*Créer un compte*), or with an existing **Mastodon account** (*Se connecter
+avec Mastodon*, see [With a Mastodon account](#with-a-mastodon-account)).
+
+A new account can follow, like and comment right away. **Posting** requires the *Publication* permission, granted by
+an administrator.
+
+### Signing in
+
+Sign in with your email address or username (`camille` or `@camille`) and your password. *Rester connecté* keeps you
+signed in for 30 days on this device.
+
+### Your fediverse address
+
+Your address is `@username@your-instance`. Share it with people on Mastodon or Pixelfed: they type it in their search
+to follow you.
+
+### Installing the app
+
+Socialize installs like an app, without any app store:
+
+- on iPhone or iPad, in Safari: *Share › Add to Home Screen*;
+- on Android, in Chrome: *Install app* (or *Add to Home screen*);
+- on a computer, Chrome and Edge also offer to install it from the address bar.
+
+It then opens full screen and can send [notifications](#on-this-device).
+
+### Finding your way
+
+The **menu** (on the left on a computer, at the bottom and in *Menu* on a phone) leads to the feeds, search, the
+*Créer* button, notifications, your profile and the settings. The small **?** next to page titles open the part of
+this guide that matches the page.
+
+## Account and settings
+
+Everything is set in *Réglages* (settings), tab by tab.
+
+### Profile
+
+*Réglages › Profil*: display name, biography, profile picture and cover image (4:1 banner). Both images are cropped in
+the browser (drag, zoom) and can be repositioned later without uploading them again. The biography accepts mentions
+and links.
+
+### Privacy
+
+Two checkboxes in *Réglages › Profil*:
+
+- **Réserver mes listes à mes abonnés**: other visitors only see how many followers and followed accounts you have, not
+  the lists.
+- **Valider moi-même les demandes d'abonnement**: every new follower, local or from the fediverse, waits for your
+  approval before seeing your followers-only posts (see [Follow requests](#follow-requests)). Unticking it
+  accepts the pending requests.
+
+### Password
+
+*Réglages › Mot de passe*: enter your current password, then the new one twice (at least 10 characters; a password
+known to have leaked is refused). Your other devices and browsers are signed out, this one stays signed in.
+
+Forgot your password: ask an administrator to choose a new one for you.
+
+### Appearance
+
+*Réglages › Apparence*, personal and applied on all your devices:
+
+- **Theme**: light, dark, night violet or automatic (follows the device setting), previewed instantly;
+- **Media filter**: off, light, medium or strong. It softens the colors of photos and videos in feeds and grids; post
+  pages, the viewer and stories keep the original colors. Your files are never modified.
+
+### Other tabs
+
+- *Groupes*: your [audience groups](#audience-groups);
+- *Immich* and *Synology*: your [photo libraries](#immich-and-synology-photo-libraries);
+- *Instagram*: [posting to Instagram](#also-posting-to-instagram).
 
 ## Posting
 
-Use the **Create** button (*Créer*) and choose *Publication* or *Story*. Only accounts with the **Publish**
-permission can post (administrators always can).
+The **Créer** button offers *Publication* (post) or *Story* (see [Stories](#stories)). It requires the
+*Publication* permission, granted by an administrator.
 
-### Posts
+### Creating a post
 
-- Up to **20 photos and videos** per post, from your device or from a connected photo library
-  ([Immich, Synology Photos](Integrations)). Selections add up; reorder by drag and drop or with ◀ ▶, open the
-  magnifier for a large preview, remove a media from the preview.
-- **Alt text** for every media — please describe your images for people using screen readers.
-- **Caption** with `#hashtags` and mentions (see below), **location**, and an optional **content warning** that
-  blurs the media until the viewer chooses to see it.
-- **Music** (*Ajouter une musique*): search Creative Commons tracks from Openverse, preview them, pick the start of
-  the 30-second loop. Credits are displayed automatically. Your favorite tracks are suggested first.
-- **Visibility**:
+- Up to **20 photos and videos**, from the device or a connected photo library ([Immich or Synology
+  Photos](#immich-and-synology-photo-libraries)). Selections add up; reorder by drag and drop or with ◀ ▶; the magnifier opens a large
+  preview; remove a media from the preview.
+- **Alt text** for each media: describe the image for people using a screen reader.
+- **Caption**, with `#hashtags`, mentions and links (see [Mentions, hashtags and links](#mentions-hashtags-and-links)).
+- Optional **location**.
+- Optional **content warning**: media stay blurred until someone chooses to see them.
 
-| Visibility | Who can see it | Sent to the fediverse |
+Originals and their metadata are kept; public copies do not contain your GPS position.
+
+### Adding music
+
+*Ajouter une musique* searches Creative Commons tracks on Openverse: preview, then choose where the 30-second loop
+starts. The track plays while the post is on screen; its credits (title, artist, license) show under the author. Your
+favorites come first.
+
+### Visibility
+
+| Visibility | Who sees it | Sent to the fediverse |
 | --- | --- | --- |
-| *Public* | Everyone, listed in public feeds | Yes |
-| *Non répertorié* (unlisted) | Anyone with the link, not listed in feeds | No |
+| *Public* | Everyone, in public feeds | Yes |
+| *Non répertorié* (unlisted) | Anyone with the link, not in feeds | No |
 | *Abonnés* (followers) | Your accepted followers | Yes |
-| *Groupes* (groups) | Followers who belong to the selected groups | No |
+| *Groupes* (groups) | Followers who belong to the chosen groups (see [Audience groups](#audience-groups)) | No |
 | *Privé* (private) | Only you | No |
 
-Photos are converted to WebP and videos to MP4 in the background; a post containing videos stays pending
-(*en attente*) until the conversion is done, with its progress shown on your profile.
+### After posting
 
-After publishing you can **edit** the caption, location, visibility, content warning and media, **archive** the post
-(it disappears from your profile and feeds but stays visible to you under *Archives*) or **delete** it.
+Photos are converted to WebP and videos to MP4 in the background. A post with a video stays *en préparation*
+(processing) during the conversion, with its progress on your profile; it then appears by itself.
 
-### Stories
+### Editing, archiving or deleting
 
-- One photo or video per story, up to 10 at once, with an optional text overlay and music.
-- Visible for **24 hours** to everyone or to your followers (or to groups).
-- Expired stories go to your archive. From *Mes stories* you can pin them as **highlights** on your profile.
-- You can see who viewed your stories.
+From the **⋯** menu of a post:
+
+- **Modifier** (edit): caption, location, visibility, content warning and media;
+- **Archiver** (archive): the post leaves your profile and the feeds but stays visible to you in *Archives*; unarchive
+  it to bring it back;
+- **Supprimer** (delete): permanently, here and in the fediverse.
+
+## Stories
+
+A story is a photo or a video visible for **24 hours**.
+
+### Posting a story
+
+*Créer › Story*: up to 10 photos or videos at once, each one becoming a story. Overlay text and music are optional.
+Visibility is chosen as for a post: everyone, your followers or [groups](#audience-groups).
+
+### Watching stories
+
+The stories bar at the top of the feed shows yours first, then the unseen stories of the accounts you follow. Tap on
+the right to go to the next one, on the left to go back; press and hold to pause.
+
+You can see who viewed your stories.
+
+### Featuring a story
+
+An expired story moves to your story archive. From *Mes stories*, **feature** it (*à la une*): it then stays on your
+profile, under the profile picture, grouped with others under a title of your choice.
 
 ## Audience groups
 
-*Réglages › Groupes*: create groups (family, close friends…) and pick their members among your followers. When
-posting, choose the *Groupes* visibility and one or more groups. Members see a *Groupe* badge; you see the group
-names. Deleting a group makes the posts that only targeted it private.
+Groups restrict posts and stories to some of your followers: family, close friends…
 
-## Feed, likes and comments
+### Creating a group
 
-- **Home** (*Publications*): posts of the accounts you follow and your own. The story bar shows your stories first,
-  then unseen stories of the accounts you follow.
-- **Like** with the heart or a double tap; click the counter to see who liked a post.
-- **Comment** directly in the feed; the author of a comment or of the post can delete it.
-- The **⋯ menu** of a post: open, share (e-mail, copy link, Facebook, Instagram, system share sheet), see on the
-  original instance, edit, archive, delete.
-- Videos play muted when visible; the sound button applies to all videos. Click a photo or video to open the
-  full-screen viewer and browse the carousel with the arrows, the keyboard or by swiping.
+*Réglages › Groupes*: create a group, name it and pick its members among your followers. A follower can belong to
+several groups, and Mastodon accounts signed in here can be members.
 
-## Mentions
+### Posting to a group
 
-In captions and comments:
+When posting, choose the *Groupes* visibility and one or more groups. Members see a *Groupe* badge on the post; only
+you see the group names.
 
-| Syntax | Mentions |
+Group posts stay on the instance: they are never sent to the fediverse.
+
+Deleting a group makes the posts that only targeted it private.
+
+## Feed and interactions
+
+### The feeds
+
+- **Publications** (home): your posts and those of the accounts you follow, newest first;
+- **Local**: public posts of the accounts of this instance;
+- **Fédéré** (federated): public posts received from the fediverse, from accounts followed by people here.
+
+### Likes and comments
+
+- **Like** with the heart or a double tap on the media; the counter shows who liked.
+- **Comments** right in the feed or on the post page. The author of a comment, like the author of the post, can delete
+  it.
+
+### The post menu
+
+The **⋯** menu opens the post, shares it (link, email, Facebook, Instagram, system share sheet), shows it on its
+original instance, and for your own posts edits, archives or deletes it.
+
+### Photos and videos
+
+Videos play muted when on screen; the sound button applies to all of them. Clicking a photo or a video opens the
+full-screen viewer: arrows, keyboard or swipe to move between media.
+
+## Mentions, hashtags and links
+
+In captions, comments and the biography:
+
+| You type | It becomes |
 | --- | --- |
-| `@name` | an account of this instance |
-| `@name@instance` | an account of the fediverse (Mastodon, Pixelfed…) |
-| `ig:@name` | an Instagram account |
+| `@name` | a mention of an account of this instance |
+| `@name@instance` | a mention of a fediverse account (Mastodon, Pixelfed…) |
+| `ig:@name` | a link to an Instagram account |
+| `#word` | a hashtag |
+| `https://…`, `www.example.org`, `example.org/page` | a link |
 
-Web addresses (`https://…`, `www.example.org`, `example.org/page`) become links, here and in the fediverse.
+### Mentioning an account
 
-Suggestions appear as soon as you type `@`: accounts you follow, local accounts, then fediverse accounts. A second
-`@` switches to fediverse accounts only, and an unknown full address is looked up on its server. `Esc` closes the
-suggestions, `Ctrl+Space` opens them again. Mentioned accounts are notified.
+Suggestions appear as soon as you type `@`: accounts you follow, local accounts, then fediverse accounts. A second `@`
+switches to fediverse accounts only, and an unknown full address is looked up on its server. `Esc` closes the
+suggestions, `Ctrl+Space` reopens them. Mentioned accounts are notified, here and in the fediverse.
 
-## Following
+### Links
 
-Search accounts (*Recherche*) by name or by fediverse address (`@name@instance`). Following a remote account
-imports its recent photo and video posts. Remote accounts that require approval show *Demande envoyée* until they
-accept. On your own profile you can remove a follower or unfollow an account.
+Web addresses become links, on the page and in the fediverse, with or without `https://`. They are shortened for
+display: `https://www.example.org/a/rather/long/page` becomes `example.org/a/rather/long/pag…`. Punctuation after an
+address is not part of it.
+
+A `#` or an `@` inside an address is neither a hashtag nor a mention.
+
+## Following and followers
+
+### Finding accounts
+
+*Rechercher* (search) finds accounts by name, or by fediverse address (`@name@instance`). Following a remote account
+imports its recent photo and video posts.
+
+### Following an account
+
+*Suivre* (follow) on its profile. If the account approves its followers, the button shows *Demande envoyée* (request
+sent) until it agrees; one click cancels the request. Its followers-only posts become visible once the request is
+accepted.
+
+### Follow requests
+
+With the *Valider moi-même les demandes d'abonnement* setting (see [Privacy](#privacy)), every
+request is notified. The *Demandes* (requests) page, opened from your profile counter or the notification, lists the
+pending accounts with **Accepter** (accept) and **Refuser** (refuse). A refused account is not explicitly told; it can
+ask again later.
+
+### Managing followers and followed accounts
+
+On your profile, the *abonnés* (followers) and *abonnements* (following) counters open the lists: **Retirer** (remove)
+a follower (they are not told) or **Ne plus suivre** (unfollow) an account.
 
 ## Notifications
 
-*Notifications* lists likes, comments and mentions received from here and from the fediverse; mark them read or
-unread, or delete them. Administrators are also notified of new accounts.
+### In the app
 
-*Notifications › Sur cet appareil* enables **push notifications** on the current device: new posts and stories of
-the accounts you follow, likes and comments, follow requests to approve, each type can be switched on or off.
+*Notifications* lists what concerns you, from here and from the fediverse: likes, comments, mentions and follow
+requests. A notification opens the related post or page and is marked as read; it can also be marked as unread or
+deleted, one by one or all at once.
+
+Administrators are also told about new accounts.
+
+### On this device
+
+*Notifications › Sur cet appareil* turns on notifications on the phone or computer (on iPhone and iPad, after
+[installing the app](#installing-the-app)). Each type can be switched off:
+
+- new posts and new stories of the accounts you follow;
+- likes and comments on your posts;
+- follow requests to approve.
+
+The choice applies to every enabled device; *Désactiver* stops them on this one.
+
+## Immich and Synology photo libraries
+
+A connected photo library lets you pick the media of a post straight from your albums. Originals are copied with their
+metadata (date, location, camera) when posting.
+
+### Immich
+
+*Réglages › Immich*: address of the Immich server and an API key, created in Immich (*Account settings › API keys*)
+with the `user.read`, `asset.read`, `asset.view`, `asset.download`, `asset.statistics`, `album.read`, `album.create`
+and `albumAsset.create` permissions. The key is encrypted and never shown again.
+
+When creating a post, the **Immich** tab shows the library by day and place, with an album filter and *Aller au* to
+jump to a date. A click selects a thumbnail, the magnifier opens a large preview. Posted media can join an Immich album
+*Publié sur Socialize*. Live photos are supported.
+
+### Synology Photos
+
+*Réglages › Synology*: address of the Synology server (DSM 7), DSM username and password, and a one-time code if
+two-factor authentication is on. Only the opened session is kept, encrypted, never the password.
+
+The **Synology Photos** tab offers the personal space, the shared space and the albums, with the same previews and
+selections as Immich. When the session expires, Socialize offers to sign in again.
+
+### Mixing sources
+
+Media from the device, Immich and Synology Photos mix in a single post; caption and location are prefilled from the
+library when it has them.
+
+## Instagram
+
+### Also posting to Instagram
+
+*Réglages › Instagram* connects a **professional** Instagram account (Creator or Business, required by Instagram).
+Rules choose for which visibilities *Publier aussi sur Instagram* is ticked in advance, and whether they apply to
+stories; the box can still be changed for each post.
+
+Sending happens in the background once the media are ready. Its status shows on the post, with *Réessayer* (retry) if
+it failed; a post already online can also be sent afterwards. The connection needs a Meta app, which the instance
+administrator may provide.
+
+### Sharing to Instagram
+
+Without a professional account, **Partager vers Instagram** (**⋯** menu of a post, or *Mes stories*) opens the phone's
+share sheet with the photos and videos and copies the caption: paste it in Instagram. On a computer, the files are
+downloaded.
+
+### Mentioning an Instagram account
+
+`ig:@name` in a caption becomes a link to that Instagram account, and a real mention in the copy sent to Instagram
+(see [Mentions, hashtags and links](#mentions-hashtags-and-links)).
 
 ## Importing your Instagram archive
 
-If your account has the **Instagram import** permission, see [Integrations › Instagram import](Integrations#instagram-import).
+With the *Import Instagram* permission, granted by an administrator, you bring back your whole Instagram history
+(*Import Instagram* in the menu): posts, carousels, videos, archived posts and stories, with their original dates.
+
+### Requesting the archive from Instagram
+
+In Instagram: *Accounts Center › Your information and permissions › Download your information*. Choose the **JSON**
+format, from the beginning, and at least *Content* (posts, stories). Instagram sends one or more `.zip` files.
+
+### Uploading the archive
+
+Upload the `.zip` files (up to 20 GB in total). The upload is sent in chunks and **resumes** after an interruption.
+Private messages are never read.
+
+### Choosing what is imported
+
+Once the archive is analysed, choose the visibility of the import, then, post by post, another visibility,
+*Archiver* (archive) or *Ne pas importer* (skip). A default audience group is optional.
+
+### After the import
+
+Posts keep their date, carousels their order; posts archived on Instagram go to your archive and stories to your story
+archive. Running an import again creates no duplicates.
+
+Imported public posts are not announced to your fediverse followers, so as not to flood them. In imported captions,
+`@name` leads to that account's Instagram profile.
+
+## With a Mastodon account
+
+If the instance allows it, someone who already has a Mastodon account uses Socialize **without creating an account
+here**: *Se connecter avec Mastodon*, then choose your server and authorize access.
+
+### What changes with a Mastodon account
+
+- **Profile**: it shows your Mastodon posts; the profile is edited on your Mastodon server.
+- **Feed**: posts of the accounts you follow that the instance knows, local accounts included.
+- **Stories**: those of the local accounts you follow.
+- **Likes, comments and follows** go through your Mastodon server.
+- **Posting**: photos and videos posted from Socialize go to your Mastodon account.
+- **Instagram import**: possible if an administrator allows it; the archive is posted to your Mastodon account.
+
+Socialize acts with the authorization granted when signing in, never knowing your Mastodon password.
+
+### Creating a Mastodon account
+
+If the administrator set it up, the sign-in screen also offers to create an account on a chosen Mastodon server.
+
+## Administration
+
+The first account created on an instance is an administrator. Administrators find **Administration** in the menu.
+
+### Accounts
+
+*Administration › Comptes* lists the accounts of the instance, administrators flagged, and the signed-in Mastodon
+accounts.
+
+- **Create an account**: email, username, display name, password (no minimum length here) and permissions.
+- **Permissions**, granted or removed account by account:
+
+| Permission | Allows |
+| --- | --- |
+| *Publication* | Posting, creating stories, posting from Immich and Synology Photos |
+| *Import Instagram* | Importing an Instagram archive (with *Publication*) |
+
+A new account has no permission until an administrator grants it; an administrator has both. You are notified of each
+new account.
+
+- **Password**: choose a new one for an account that forgot it, then pass it on; its devices are signed out.
+- **Picture and cover** of an account, to replace if needed.
+- **Delete** an account, or revoke the access of a signed-in Mastodon account.
+- **Date of a post**: editable from the post itself.
+
+### Invitations
+
+*Administration › Invitations* creates a single-use sign-up link, valid for 7 days, sent by email or copied to pass it
+on otherwise. It works even when sign-ups are closed; a pending invitation can be revoked.
+
+### Instance block
+
+*Administration › Instance* edits the block shown next to the feeds: a title and Markdown text, with an editing toolbar
+(bold, links, lists, images). It suits a welcome note, the instance rules or a contact.
+
+### Server settings
+
+These choices are made in the instance configuration (environment file), then applied on restart:
+
+- `REGISTRATION`: `invite` (by invitation, the default), `open` or `closed`;
+- `HOME_LOGIN_ONLY=1`: hide everything from signed-out visitors;
+- `MASTODON_LOGIN`: Mastodon sign-in, open to any server or limited to a list.
+
+### From the console
+
+Everything can also be done from the command line, for example:
+
+```bash
+docker compose exec app php bin/console app:user:create alice@example.org alice --admin --name="Alice"
+printf '%s' 'new-password' | docker compose exec -T app php bin/console app:user:password alice --password-stdin
+docker compose exec app php bin/console app:federation:refresh alice --essai
+```
+
+The full list is in the instance documentation (*Console Commands*).
