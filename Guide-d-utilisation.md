@@ -274,7 +274,8 @@ prévenu) ou **Ne plus suivre** un compte.
 d'abonnement. Une notification ouvre la publication ou la page concernée et se marque lue ; elle peut aussi être
 marquée non lue ou supprimée, une à une ou toutes ensemble.
 
-Les administrateurs sont aussi prévenus des nouveaux comptes.
+Les administrateurs sont aussi prévenus des nouveaux comptes : la notification mène à l’administration, pour accorder
+ses droits au compte, ou au profil d’un compte Mastodon qui se connecte pour la première fois.
 
 ### Sur cet appareil
 
@@ -379,6 +380,13 @@ ici** : *Se connecter avec Mastodon*, puis elle choisit son serveur et autorise 
 - **Fil** : les publications des comptes que vous suivez et que l'instance connaît, comptes d'ici compris.
 - **Stories** : celles des comptes d'ici que vous suivez.
 - **« J'aime », commentaires et abonnements** passent par votre serveur Mastodon.
+- **Abonnés** : si votre compte Mastodon valide lui-même ses abonnés, les demandes venues d'ici s'acceptent ou se
+  refusent dans *Demandes*, et un abonné se retire depuis la liste de vos abonnés ; votre serveur Mastodon s'en charge.
+- **Notifications** : « J'aime », commentaires, mentions et demandes d'abonnement venus d'ici apparaissent dans
+  *Notifications*, comme pour un compte d'ici ; votre application Mastodon vous prévient aussi. Les notifications
+  sur l'appareil restent celles de votre application Mastodon.
+- **Apparence** : thème et filtre des médias se choisissent ici, dans *Apparence* (menu) ; les autres réglages
+  restent sur votre serveur Mastodon.
 - **Publier** : les photos et vidéos publiées depuis Socialize partent sur votre compte Mastodon.
 - **Import Instagram** : possible si un administrateur l'autorise ; l'archive est publiée sur votre compte Mastodon.
 
