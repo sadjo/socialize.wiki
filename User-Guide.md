@@ -103,7 +103,7 @@ Forgot your password: ask an administrator to choose a new one for you.
 
 ## Posting
 
-The **Créer** button offers *Publication* (post) or *Story* (see [Stories](#stories)). It requires the
+The **Créer** button offers *Publication* (post), *Texte* (text) or *Story* (see [Stories](#stories)). It requires the
 *Publication* permission, granted by an administrator.
 
 ### Creating a post
@@ -117,6 +117,17 @@ The **Créer** button offers *Publication* (post) or *Story* (see [Stories](#sto
 - Optional **content warning**: media stay blurred until someone chooses to see them.
 
 Originals and their metadata are kept; public copies do not contain your GPS position.
+
+### Posting a text
+
+At the top of *Nouvelle publication*, two tabs: **Photos et vidéos** and **Texte**. The Texte tab posts a text alone,
+without photo or video, up to 2,200 characters, with `#hashtags`, mentions and links. It puts the text forward and
+hides what only media need: music and posting to Instagram. The text already written is kept when switching tabs.
+
+When the text contains a link, the post shows a **preview** of the first one: site, title, description and image of
+the page. The image is copied to your instance: visitors load nothing from the linked site.
+
+A text post goes to the fediverse as an ordinary message, readable from Mastodon and other networks.
 
 ### Adding music
 
@@ -194,6 +205,18 @@ Deleting a group makes the posts that only targeted it private.
 - **Publications** (home): your posts and those of the accounts you follow, newest first;
 - **Local**: public posts of the accounts of this instance;
 - **Fédéré** (federated): public posts received from the fediverse, from accounts followed by people here.
+
+### Text posts
+
+Posts without photo or video, from here or from the fediverse, show in the feed like the others: the text in place of
+the media, cut after six lines (*Afficher plus* expands it), with a preview of their first link. With a content
+warning, the text waits until someone chooses to show it.
+
+On a profile, two tabs: **Photos**, the grid of posts with media, and **Textes**, the list of text posts, each with
+its count. The profile opens on the one with more posts.
+
+The profile of a fediverse account shows its recent posts, even if nobody follows it here yet, and the follower,
+following and post counts given by its instance.
 
 ### Likes and comments
 
@@ -380,7 +403,8 @@ here**: *Se connecter avec Mastodon*, then choose your server and authorize acce
   a local account; your Mastodon app notifies you as well. Device notifications remain those of your Mastodon app.
 - **Appearance**: theme and media filter are chosen here, in *Apparence* (menu); the other settings stay on your
   Mastodon server.
-- **Posting**: photos and videos posted from Socialize go to your Mastodon account.
+- **Posting**: photos, videos and texts posted from Socialize go to your Mastodon account; the *Texte* tab posts a
+  message without media.
 - **Instagram import**: possible if an administrator allows it; the archive is posted to your Mastodon account.
 
 Socialize acts with the authorization granted when signing in, never knowing your Mastodon password.

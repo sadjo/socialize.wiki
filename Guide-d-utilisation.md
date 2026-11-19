@@ -105,7 +105,7 @@ Mot de passe oublié : demandez à un administrateur de vous en choisir un nouve
 
 ## Publier
 
-Le bouton **Créer** propose *Publication* ou *Story* (voir [Stories](#stories)). Il faut le droit *Publication*,
+Le bouton **Créer** propose *Publication*, *Texte* ou *Story* (voir [Stories](#stories)). Il faut le droit *Publication*,
 accordé par un administrateur.
 
 ### Créer une publication
@@ -119,6 +119,19 @@ accordé par un administrateur.
 - **Avertissement de contenu** facultatif : les médias restent floutés jusqu'à ce qu'on choisisse de les voir.
 
 Les originaux et leurs métadonnées sont conservés ; les copies publiques ne contiennent pas votre position GPS.
+
+### Publier un texte
+
+En haut de *Nouvelle publication*, deux onglets : **Photos et vidéos** et **Texte**. L'onglet Texte publie un texte
+seul, sans photo ni vidéo, jusqu'à 2 200 caractères, avec `#hashtags`, mentions et liens. Il met le texte en avant et
+masque ce qui ne sert qu'aux médias : musique et publication sur Instagram. Le texte déjà écrit est gardé quand on
+change d'onglet.
+
+Quand le texte contient un lien, la publication montre un **aperçu** du premier : site, titre, description et image de
+la page. L'image est copiée sur votre instance : les visiteurs ne chargent rien depuis le site du lien.
+
+Une publication texte part dans le fédivers comme un message ordinaire, lisible depuis Mastodon et les autres
+réseaux.
 
 ### Ajouter une musique
 
@@ -198,6 +211,18 @@ Supprimer un groupe rend privées les publications qui ne visaient que lui.
   anciennes ;
 - **Local** : les publications publiques des comptes de cette instance ;
 - **Fédéré** : les publications publiques reçues du fédivers, venues des comptes que suivent les personnes d'ici.
+
+### Publications texte
+
+Les publications sans photo ni vidéo, d'ici ou du fédivers, s'affichent dans le fil comme les autres : le texte à la
+place des médias, coupé après six lignes (*Afficher plus* le déplie), avec l'aperçu de leur premier lien. Avec un
+avertissement de contenu, le texte attend qu'on choisisse de l'afficher.
+
+Sur un profil, deux onglets : **Photos**, la grille des publications avec médias, et **Textes**, la liste des
+publications texte, chacun avec son nombre. Le profil s'ouvre sur celui qui en a le plus.
+
+Le profil d'un compte du fédivers montre ses publications récentes, même si personne ne le suit encore ici, et les
+nombres d'abonnés, d'abonnements et de publications donnés par son instance.
 
 ### J'aime et commentaires
 
@@ -387,7 +412,8 @@ ici** : *Se connecter avec Mastodon*, puis elle choisit son serveur et autorise 
   sur l'appareil restent celles de votre application Mastodon.
 - **Apparence** : thème et filtre des médias se choisissent ici, dans *Apparence* (menu) ; les autres réglages
   restent sur votre serveur Mastodon.
-- **Publier** : les photos et vidéos publiées depuis Socialize partent sur votre compte Mastodon.
+- **Publier** : les photos, vidéos et textes publiés depuis Socialize partent sur votre compte Mastodon ; l'onglet
+  *Texte* publie un message sans média.
 - **Import Instagram** : possible si un administrateur l'autorise ; l'archive est publiée sur votre compte Mastodon.
 
 Socialize agit avec l'autorisation accordée à la connexion, sans jamais connaître votre mot de passe Mastodon.
