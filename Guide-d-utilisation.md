@@ -29,15 +29,27 @@ comptes Mastodon ou Pixelfed, et être suivi par eux, sans qu'ils aient besoin d
 
 Selon le choix de son administrateur, on rejoint une instance par une **invitation** (un lien reçu par e-mail ou
 transmis autrement), par **inscription libre** (*Créer un compte*), ou avec un **compte Mastodon** existant
-(*Se connecter avec Mastodon*, voir [Avec un compte Mastodon](#avec-un-compte-mastodon)).
+(onglet *Mastodon* de l'écran de connexion, voir [Avec un compte Mastodon](#avec-un-compte-mastodon)).
 
 Un nouveau compte peut tout de suite suivre, aimer et commenter. **Publier** demande le droit *Publication*, accordé
 par un administrateur.
 
 ### Se connecter
 
-La connexion se fait avec l'adresse e-mail ou le nom d'utilisateur (`camille` ou `@camille`) et le mot de passe.
-*Rester connecté* garde la session ouverte 30 jours sur cet appareil.
+L'écran de connexion a deux onglets quand l'instance accepte les comptes Mastodon :
+
+- **socialize.example**, pour un compte créé ici : l'adresse e-mail ou le nom d'utilisateur (`camille` ou `@camille`)
+  et le mot de passe. *Rester connecté* garde la session ouverte 30 jours sur cet appareil ;
+- **Mastodon**, pour un compte Mastodon : le serveur et le nom d'utilisateur, sans le @ (voir
+  [Avec un compte Mastodon](#se-connecter-avec-mastodon)).
+
+L'écran rouvre le dernier onglet choisi sur l'appareil.
+
+### Mot de passe oublié
+
+Dans l'onglet *socialize.example*, *Mot de passe oublié ?* demande l'adresse e-mail ou le nom d'utilisateur du compte,
+puis envoie par e-mail un lien pour choisir un nouveau mot de passe. Ce lien est valable une heure et ne sert qu'une
+fois. Pour un compte Mastodon, le mot de passe se change sur son serveur : *Mot de passe Mastodon oublié ?* y mène.
 
 ### Votre adresse dans le fédivers
 
@@ -401,7 +413,18 @@ légendes importées, `@nom` mène au profil Instagram de ce compte.
 ## Avec un compte Mastodon
 
 Si l'instance le permet, une personne qui a déjà un compte Mastodon utilise Socialize **sans créer de compte
-ici** : *Se connecter avec Mastodon*, puis elle choisit son serveur et autorise l'accès.
+ici**, depuis l'onglet *Mastodon* de l'écran de connexion.
+
+### Se connecter avec Mastodon
+
+1. Choisissez votre **serveur** (par exemple mastodon.social) et indiquez votre **identifiant**, sans le @ : `alice`
+   pour `@alice@mastodon.social`. Une adresse complète `@alice@serveur` fonctionne aussi.
+2. *Continuer sur Mastodon* ouvre la page de votre serveur : vous y tapez votre mot de passe, puis vous autorisez
+   Socialize.
+3. De retour ici, vous êtes connecté.
+
+Les liens sous le formulaire mènent au serveur choisi : *Créer un compte Mastodon* et *Mot de passe Mastodon
+oublié ?*.
 
 ### Ce qui change avec un compte Mastodon
 
