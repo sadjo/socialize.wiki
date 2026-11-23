@@ -393,7 +393,8 @@ downloaded.
 ## Importing your Instagram archive
 
 With the *Import Instagram* permission, granted by an administrator, you bring back your whole Instagram history
-(*Import Instagram* in the menu): posts, carousels, videos, archived posts and stories, with their original dates.
+(*Réglages › Instagram › Importer mon archive*, the settings): posts, carousels, videos, archived posts and stories,
+with their original dates. An import in progress is shown there, with a button to resume it.
 
 ### Requesting the archive from Instagram
 
@@ -446,7 +447,8 @@ The links below the form lead to the chosen server: *Créer un compte Mastodon* 
   Mastodon server.
 - **Posting**: photos, videos and texts posted from Socialize go to your Mastodon account; the *Texte* tab posts a
   message without media.
-- **Instagram import**: possible if an administrator allows it; the archive is posted to your Mastodon account.
+- **Instagram import**: possible if an administrator allows it, from *Apparence › Instagram*; the archive is posted
+  to your Mastodon account.
 
 Socialize acts with the authorization granted when signing in, never knowing your Mastodon password.
 

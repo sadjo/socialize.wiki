@@ -400,8 +400,8 @@ Instagram (voir [Mentions, hashtags et liens](#mentions-hashtags-et-liens)).
 ## Importer son archive Instagram
 
 Avec le droit *Import Instagram*, accordé par un administrateur, vous rapatriez tout votre historique Instagram
-(*Import Instagram* dans le menu) : publications, carrousels, vidéos, publications archivées et stories, avec leurs
-dates d'origine.
+(*Réglages › Instagram › Importer mon archive*) : publications, carrousels, vidéos, publications archivées et stories,
+avec leurs dates d'origine. Un import en cours y est signalé, avec un bouton pour le reprendre.
 
 ### Demander l'archive à Instagram
 
@@ -458,7 +458,8 @@ oublié ?*.
   restent sur votre serveur Mastodon.
 - **Publier** : les photos, vidéos et textes publiés depuis Socialize partent sur votre compte Mastodon ; l'onglet
   *Texte* publie un message sans média.
-- **Import Instagram** : possible si un administrateur l'autorise ; l'archive est publiée sur votre compte Mastodon.
+- **Import Instagram** : possible si un administrateur l'autorise, depuis *Apparence › Instagram* ; l'archive est
+  publiée sur votre compte Mastodon.
 
 Socialize agit avec l'autorisation accordée à la connexion, sans jamais connaître votre mot de passe Mastodon.
 
