@@ -265,7 +265,7 @@ de la voir sur son instance d'origine, et pour vos publications de la modifier, 
 
 ### Photos et vidéos
 
-Les vidéos se lisent sans le son quand elles sont à l'écran ; le bouton du son vaut pour toutes. Un clic sur une photo
+Les vidéos se lisent sans le son quand elles sont à l'écran ; le bouton du son vaut pour toutes. Si l'appareil bloque la lecture automatique (mode économie d'énergie sur iPhone et iPad), un bouton ▶ apparaît sur la vidéo : touchez-le pour la lancer. Un clic sur une photo
 ou une vidéo ouvre la visionneuse plein écran : flèches, clavier ou balayage pour passer d'un média à l'autre.
 
 ## Mentions, hashtags et liens
@@ -282,8 +282,8 @@ Dans les légendes, les commentaires et la biographie :
 
 ### Mentionner un compte
 
-Les suggestions apparaissent dès « @ » : comptes suivis, comptes d'ici, puis du fédivers. Un second « @ » bascule vers
-les comptes du fédivers seulement, et une adresse complète encore inconnue est cherchée sur son serveur. Échap ferme
+Dans une légende ou un commentaire, les suggestions apparaissent dès « @ » : comptes suivis, comptes d'ici, puis du
+fédivers. Un second « @ » bascule vers les comptes du fédivers seulement, et une adresse complète encore inconnue est cherchée sur son serveur. Échap ferme
 les suggestions, Ctrl+Espace les rouvre. Les comptes mentionnés sont prévenus, ici comme dans le fédivers.
 
 ### Les liens
@@ -337,9 +337,13 @@ avoir [installé l'application](#installer-lapplication)). Chaque type peut êtr
 
 - nouvelles publications et nouvelles stories des comptes suivis ;
 - « J'aime » et commentaires sur vos publications ;
+- mentions de votre compte, dans une publication ou un commentaire ;
 - demandes d'abonnement à valider.
 
 Le réglage vaut pour chaque appareil activé ; *Désactiver* l'arrête sur celui-ci.
+
+Dans Brave sur ordinateur, l'activation échoue tant que *Utiliser les services Google pour la messagerie push* est
+désactivé : activez-le dans `brave://settings/privacy`, redémarrez Brave, puis réessayez.
 
 ## Photothèques Immich et Synology
 

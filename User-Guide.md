@@ -259,7 +259,7 @@ original instance, and for your own posts edits, archives or deletes it.
 
 ### Photos and videos
 
-Videos play muted when on screen; the sound button applies to all of them. Clicking a photo or a video opens the
+Videos play muted when on screen; the sound button applies to all of them. If the device blocks autoplay (Low Power Mode on iPhone and iPad), a ▶ button appears on the video: tap it to play. Clicking a photo or a video opens the
 full-screen viewer: arrows, keyboard or swipe to move between media.
 
 ## Mentions, hashtags and links
@@ -276,8 +276,8 @@ In captions, comments and the biography:
 
 ### Mentioning an account
 
-Suggestions appear as soon as you type `@`: accounts you follow, local accounts, then fediverse accounts. A second `@`
-switches to fediverse accounts only, and an unknown full address is looked up on its server. `Esc` closes the
+In a caption or a comment, suggestions appear as soon as you type `@`: accounts you follow, local accounts, then
+fediverse accounts. A second `@` switches to fediverse accounts only, and an unknown full address is looked up on its server. `Esc` closes the
 suggestions, `Ctrl+Space` reopens them. Mentioned accounts are notified, here and in the fediverse.
 
 ### Links
@@ -331,9 +331,13 @@ its rights, or to the profile of a Mastodon account signing in for the first tim
 
 - new posts and new stories of the accounts you follow;
 - likes and comments on your posts;
+- mentions of your account, in a post or a comment;
 - follow requests to approve.
 
 The choice applies to every enabled device; *Désactiver* stops them on this one.
+
+In Brave on a computer, enabling fails while *Use Google services for push messaging* is off: turn it on in
+`brave://settings/privacy`, restart Brave, then try again.
 
 ## Immich and Synology photo libraries
 
