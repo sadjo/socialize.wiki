@@ -318,9 +318,52 @@ Une story est une photo ou une vidéo visible **24 heures**.
 
 ### Publier une story
 
-*Créer › Story* : jusqu'à 10 photos ou vidéos à la fois, chacune devenant une story. Un texte superposé et une musique
-sont facultatifs. La visibilité se choisit comme pour une publication : tout le monde, vos abonnés ou des
+*Créer › Story* : jusqu'à 10 photos ou vidéos à la fois, chacune devenant une story. Des textes et une musique sont
+facultatifs. La visibilité se choisit comme pour une publication : tout le monde, vos abonnés ou des
 [groupes](#groupes-dabonnés).
+
+#### Décorer une story en plein écran
+
+Sous les médias choisis, touchez une story (ou *Textes, stickers, filtres et musique*) : elle s'ouvre en plein écran,
+comme sur Instagram, avec ses outils par-dessus. Chaque story a ses propres textes (10 au plus), stickers (10 au plus)
+et filtre ; les vignettes du bas passent d'une story à l'autre. *Terminé*, la flèche ou le bouton Retour du téléphone
+ramènent au formulaire, sans rien perdre.
+
+- **Texte** : *Aa*, ou touchez la story à l'endroit voulu, et écrivez **directement sur la story** (sur plusieurs
+  lignes si besoin). Au-dessus du clavier, la **couleur** et la **police** (*Classique*, *Élégante*, *Machine à
+  écrire*, *Manuscrite*, *Affiche*, *Néon*) ; en haut, le bouton *A* change le **fond** (aucun, plein, translucide,
+  contour) et le suivant l'**alignement** ; le curseur vertical à gauche règle la **taille**. *Terminé* pose le texte ;
+  touchez-le pour le reprendre.
+- **Placer** : faites glisser un texte ou un sticker ; pincez-le à deux doigts pour l'agrandir ou le faire pivoter
+  (sur ordinateur : la molette, ou les curseurs de taille et de rotation). **Retirer** : faites-le glisser sur la
+  corbeille, ou touchez la corbeille du bas une fois le sticker choisi.
+- Au clavier : Tab va d'un calque à l'autre, Entrée reprend un texte, les flèches déplacent, Suppr retire, Échap
+  termine puis ferme.
+
+Les textes et stickers s'affichent à la même place dans la visionneuse, quel que soit l'écran.
+
+#### Stickers
+
+*☺* ouvre un panneau à trois onglets :
+
+- **Emojis** : un emoji fréquent, ou n'importe lequel tapé dans *Autre emoji*.
+- **Infos** : une **mention** (@compte, lien vers son profil dans la visionneuse), un **hashtag**, un **lieu** ou
+  l'**heure**.
+- **Images et GIF** : des images libres d'**OpenMoji** (emojis dessinés), d'**Openverse** (*Images* : illustrations
+  détourées ; *GIF animés*). La recherche se fait en anglais (*heart*, *sun*, *cat*…). L'image choisie est copiée sur
+  le serveur à la publication ; son auteur et sa licence s'affichent en haut de la story.
+
+#### Filtres
+
+*✨* affiche le bandeau des **filtres** (*Original*, *Lumineux*, *Chaud*, *Froid*, *Vintage*, *Noir et blanc*,
+*Intense*, *Pastel*) ; on peut aussi **balayer** la story vers la gauche ou la droite : le nom du filtre s'affiche.
+
+#### Musique et son des vidéos
+
+*♫* ouvre la **musique**, commune à toutes les stories publiées ensemble. Avec une musique, *Son des vidéos sous la
+musique* règle le son d'origine d'une
+story vidéo : **Coupé** (la musique seule), **En fond** ou **Plein**. Pour partager la story sur Instagram, textes et musique sont incrustés dans le
+fichier (voir [Instagram](#instagram)).
 
 ### Regarder les stories
 
@@ -718,6 +761,10 @@ photos et des vidéos.
 Sans compte professionnel, **Partager vers Instagram** (menu **⋯** d'une publication, ou *Mes stories*) ouvre le
 partage du téléphone avec les photos et les vidéos, et copie la légende : il reste à la coller dans Instagram. Sur
 ordinateur, les fichiers se téléchargent.
+
+Une story avec des textes, des stickers, un filtre ou une musique part **telle que vous la voyez** : textes,
+stickers (GIF animés compris) et filtre incrustés, musique intégrée au son (une photo avec musique devient une vidéo de 15 secondes ; une vidéo est coupée à 60 secondes, la limite
+d'Instagram). Il en va de même pour *Publier aussi sur Instagram*.
 
 ### Mentionner un compte Instagram
 
