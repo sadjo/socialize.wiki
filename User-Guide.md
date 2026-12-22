@@ -214,6 +214,8 @@ Forgot your password: ask an administrator to choose a new one for you.
 - **Theme**: light, dark, night violet or automatic (follows the device setting), previewed instantly;
 - **Media filter**: off, light, medium or strong. It softens the colors of photos and videos in feeds and grids; post
   pages, the viewer and stories keep the original colors. Your files are never modified.
+- **Your public profile theme**: the one signed-out visitors see on your profile (`/@you`, its followers and
+  following lists); *Automatic* follows the visitor's device. Signed-in people keep their own theme.
 
 ### Language
 
@@ -602,7 +604,14 @@ following and post counts given by its instance.
 
 The **⋯** menu opens the post, shares it (link, email, Facebook, Instagram, system share sheet), shows it on its
 original instance, and for your own posts shares it by a link that expires (see
-[Sharing by link](#sharing-by-link)), edits, archives or deletes it.
+[Sharing by link](#sharing-by-link)), pins it to your profile, edits, archives or deletes it.
+
+### Pinning to your profile
+
+*⋯ › Pin to profile* puts one of your posts at the top of your profile, before the most recent ones, marked with a
+pushpin; up to three, the last one pinned first. A text post is pinned at the top of the *Texts* tab. Pinning does
+not change its visibility: a followers-only post stays hidden from everyone else. *⋯ › Unpin from profile* puts it
+back in its place; archiving it unpins it too.
 
 ### Photos and videos
 
